@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  nudgewol:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes:
+      - ${PATH_TO_SCRIPTS}:/app  # Mount entire project directory
+    network_mode: host  # Required for WoL broadcasts
+    restart: unless-stopped
+    command: >
+      bash -c "
+        apt-get update && 
+        apt-get install -y iputils-ping &&
+        pip install flask flask-cors &&
+        python nudgewol-web.py
+      "
+    environment:
+      - PYTHONUNBUFFERED=1
