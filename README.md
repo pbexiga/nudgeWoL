@@ -16,6 +16,8 @@ A simple, lightweight Wake-on-LAN (WoL) tool with both command-line and web inte
 
 **note:** the cli is completely standalone if you need it to be - just ignore the web part and give it a go
 
+![nudgeWoL Interface](images/nudgewol-web.png "nudgeWoL web interface")
+
 ## 🚀 Quick Start
 
 ### Option 1: Direct CLI Usage
@@ -166,8 +168,6 @@ python nudgewol-web.py
 ```
 
 Access the web interface at `http://your-server:3000` after starting.
-
-![nudgeWoL Interface](images/nudgewol-web.png "nudgeWoL web interface")
 
 ## 🐳 Docker Deployment
 
