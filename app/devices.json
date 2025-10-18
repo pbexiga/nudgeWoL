@@ -1,0 +1,19 @@
+{
+  "broadcast_address": "255.255.255.255",
+  "devices": [
+    {
+      "name": "Gaming PC",
+      "description": "Windows desktop computer",
+      "mac": "d8:bb:c1:3a:16:0a",
+      "ip": "192.168.1.100",
+      "broadcast_address": "192.168.1.255"
+    },
+    {
+      "name": "Home Server",
+      "description": "Linux server in basement",
+      "mac": "aa:bb:cc:dd:ee:ff",
+      "ip": "10.0.1.50",
+      "broadcast_address": "10.0.1.255"
+    }
+  ]
+}
